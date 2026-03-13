@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Luxury Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage" class="container">
+
+    <h2>Luxury Car Portal</h2>
+
+    <input type="text" id="username" placeholder="Enter Username">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="error"></p>
+
+</div>
+
+
+<!-- WELCOME PAGE -->
+
+<div id="welcomePage" class="container" style="display:none;">
+
+    <h1>Welcome!</h1>
+
+    <p class="mainQuote">
+        "Success usually comes to those who are too busy to be looking for it."
+    </p>
+
+    <!-- LUXURY CAR IMAGE USING HYPERLINK -->
+
+    <img
+            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+            class="carImage"
+    >
+
+    <h3>Legend Quotes</h3>
+
+    <div class="quotes">
+
+        <p>"The way to get started is to quit talking and begin doing." – Walt Disney</p>
+
+        <p>"Don't watch the clock; do what it does. Keep going." – Sam Levenson</p>
+
+        <p>"Dream big and dare to fail." – Norman Vaughan</p>
+
+        <p>"Your time is limited, so don't waste it living someone else's life." – Steve Jobs</p>
+
+    </div>
+
+    <button onclick="logout()">Logout</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
